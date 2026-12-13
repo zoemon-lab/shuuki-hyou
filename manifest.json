@@ -1,0 +1,27 @@
+{
+  "name": "シュウキヒョウ｜元素記号と周期表",
+  "short_name": "シュウキヒョウ",
+  "description": "周期表（118元素）を金属・非金属や族の色分けで表示、タップで原子番号・族・周期・中学でのポイント。クイズは「記号→名前」「名前→記号（4択／キー入力）」「周期表のどこ？（タップ）」「物質の化学式」「イオンの化学式」。範囲は中学で覚える元素",
+  "id": "/shuuki-hyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
